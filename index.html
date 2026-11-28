@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Chess Arena</title><link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script><script src="/socket.io/socket.io.js"></script></head><body>
+<main id="home" class="glass"><h1>♟️ CHESS ARENA</h1>
+<label>⏱ Vaqt<select id="time"><option value="1">1 daqiqa</option><option value="3">3 daqiqa</option><option value="5">5 daqiqa</option><option value="10" selected>10 daqiqa</option><option value="15">15 daqiqa</option><option value="30">30 daqiqa</option><option value="0">Vaqtsiz</option></select></label>
+<label>🤖 Bot darajasi<select id="lvl"><option value="1">🟢 Oson</option><option value="2" selected>🟡 O‘rtacha</option><option value="3">🔴 Qiyin</option><option value="4">👑 Professional</option></select></label>
+<label>🎨 Rangim<select id="clr"><option value="w">Oq</option><option value="b">Qora</option></select></label>
+<button onclick="run('bot')">🤖 Bot bilan o‘ynash</button><button onclick="run('friend')">👥 Do‘st bilan o‘ynash</button><button onclick="run('random')">🌐 Tasodifiy raqib</button>
+<button onclick="run('rating')">🏆 Reyting</button><button onclick="run('profile')">👤 Profil va statistika</button><button onclick="run('rules')">📖 Qoidalar</button></main>
+<section id="game" hidden><div class="pl" id="pt"></div><div id="board"></div><div class="pl" id="pb"></div><div id="ctl"></div><div id="hist"></div></section>
+<div id="panel" class="glass" hidden></div><script src="game.js"></script></body></html>
